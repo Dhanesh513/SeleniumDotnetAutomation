@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\DhaneshWorkspace\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj": {}
+    "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj": {}
   },
   "projects": {
-    "C:\\DhaneshWorkspace\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj": {
+    "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\DhaneshWorkspace\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj",
+        "projectUniqueName": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj",
         "projectName": "SeleniumDotnetAutomation",
-        "projectPath": "C:\\DhaneshWorkspace\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj",
+        "projectPath": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj",
         "packagesPath": "C:\\Users\\dhane\\.nuget\\packages\\",
-        "outputPath": "C:\\DhaneshWorkspace\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation\\obj\\",
+        "outputPath": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -50,6 +50,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "ExtentReports": {
+              "target": "Package",
+              "version": "[5.0.4, )"
+            },
             "Microsoft.NET.Test.Sdk": {
               "target": "Package",
               "version": "[17.8.0, )"

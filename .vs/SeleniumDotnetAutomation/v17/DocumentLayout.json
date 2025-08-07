@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA65884-CE54-85AF-5ED7-4C35F96916C4}|SeleniumDotnetAutomation.csproj|c:\\dhaneshworkspace\\csharpecode\\seleniumdotnetautomation\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AA65884-CE54-85AF-5ED7-4C35F96916C4}|SeleniumDotnetAutomation.csproj|solutionrelative:unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA65884-CE54-85AF-5ED7-4C35F96916C4}|SeleniumDotnetAutomation.csproj|c:\\dhaneshworkspace\\csharpecode\\seleniumdotnetautomation\\flipkart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AA65884-CE54-85AF-5ED7-4C35F96916C4}|SeleniumDotnetAutomation.csproj|solutionrelative:flipkart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA65884-CE54-85AF-5ED7-4C35F96916C4}|SeleniumDotnetAutomation.csproj|c:\\dhaneshworkspace\\csharpecode\\seleniumdotnetautomation\\utility\\myextendreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AA65884-CE54-85AF-5ED7-4C35F96916C4}|SeleniumDotnetAutomation.csproj|solutionrelative:utility\\myextendreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA65884-CE54-85AF-5ED7-4C35F96916C4}|SeleniumDotnetAutomation.csproj|c:\\dhaneshworkspace\\csharpecode\\seleniumdotnetautomation\\seleniumdotnetautomation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1AA65884-CE54-85AF-5ED7-4C35F96916C4}|SeleniumDotnetAutomation.csproj|solutionrelative:seleniumdotnetautomation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Flipkart.cs",
+              "DocumentMoniker": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\Flipkart.cs",
+              "RelativeDocumentMoniker": "Flipkart.cs",
+              "ToolTip": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\Flipkart.cs",
+              "RelativeToolTip": "Flipkart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T08:56:46.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyExtendReport.cs",
+              "DocumentMoniker": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\Utility\\MyExtendReport.cs",
+              "RelativeDocumentMoniker": "Utility\\MyExtendReport.cs",
+              "ToolTip": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\Utility\\MyExtendReport.cs",
+              "RelativeToolTip": "Utility\\MyExtendReport.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T08:39:35.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTest1.cs",
+              "ToolTip": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTest1.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T08:37:50.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SeleniumDotnetAutomation",
+              "DocumentMoniker": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj",
+              "RelativeDocumentMoniker": "SeleniumDotnetAutomation.csproj",
+              "ToolTip": "C:\\DhaneshWorkspace\\Csharpecode\\SeleniumDotnetAutomation\\SeleniumDotnetAutomation.csproj",
+              "RelativeToolTip": "SeleniumDotnetAutomation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-07T08:37:45.721Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 106,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
